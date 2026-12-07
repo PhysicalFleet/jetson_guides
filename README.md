@@ -13,7 +13,7 @@ Made by [PhysicalFleet](https://physicalfleet.io): infrastructure to remotely ma
 - [Run in production](#run-in-production): monitoring, security, remote access, updates, logs
 - [JetPack versions at a glance](#jetpack-versions-at-a-glance)
 - [Check what a Jetson runs](#check-what-a-jetson-runs)
-- [Free tools](#free-tools)
+- [Free tools](#free-tools): jetson_hardening
 - [License](#license)
 
 ## Set up
@@ -119,7 +119,14 @@ bash jetson_guides/scripts/jetson-info.sh
 
 ## Free tools
 
-Two free, open-source tools for Jetson are coming soon under the PhysicalFleet organization: **jetson_monitor** (monitoring) and **jetson_hardening** (a security check). This section will link them when they are published.
+### [jetson_hardening](https://github.com/PhysicalFleet/jetson_hardening)
+A free security audit and hardening tool for one Jetson: a score and a plain explanation of every risk in your browser, with one-click fixes you preview first and can undo. Nothing changes until you press Apply, SSH and firewall changes undo themselves unless you confirm a new login works, and it never touches fuses, the bootloader or partitions. It goes with the [security hardening checklist](https://physicalfleet.io/jetson/jetson-security-hardening).
+```bash
+git clone https://github.com/PhysicalFleet/jetson_hardening
+sudo python3 jetson_hardening/run.py      # prints a link to its web UI on port 9393
+```
+
+A free monitoring tool, **jetson_monitor**, is coming soon. This section will link it when it is published.
 
 ## License
 
