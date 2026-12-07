@@ -13,7 +13,7 @@ Made by [PhysicalFleet](https://physicalfleet.io): infrastructure to remotely ma
 - [Run in production](#run-in-production): monitoring, security, remote access, updates, logs
 - [JetPack versions at a glance](#jetpack-versions-at-a-glance)
 - [Check what a Jetson runs](#check-what-a-jetson-runs)
-- [Free tools](#free-tools): jetson_hardening
+- [Free tools](#free-tools): jetson_hardening, jetson_monitor
 - [License](#license)
 
 ## Set up
@@ -126,7 +126,12 @@ git clone https://github.com/PhysicalFleet/jetson_hardening
 sudo python3 jetson_hardening/run.py      # prints a link to its web UI on port 9393
 ```
 
-A free monitoring tool, **jetson_monitor**, is coming soon. This section will link it when it is published.
+### [jetson_monitor](https://github.com/PhysicalFleet/jetson_monitor)
+A free live dashboard and health check for one Jetson: GPU and CPU load, clocks, temperatures, power per rail, memory, video and AI engines, processes and the power mode in your browser, with a plain-words fix for every problem it finds. No `pip`, no `sudo`, works offline. It goes with the guide [How to monitor GPU usage, temperature and power on a Jetson](https://physicalfleet.io/jetson/monitor-jetson-gpu-temperature-power).
+```bash
+git clone https://github.com/PhysicalFleet/jetson_monitor
+python3 jetson_monitor/run.py             # then open http://<jetson-ip>:9292
+```
 
 ## License
 
